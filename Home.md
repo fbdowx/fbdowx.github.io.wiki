@@ -26,6 +26,3 @@ Facebook Reels have become a popular way for users to share short, engaging vide
 Open reel downloader : https://fbdownz.com/facebook-reel-downloader.html
 ## We are on :** [Twitter](https://x.com/fbdownzcom)** - Facebook -  ****[Google Business](https://www.google.com/search?sca_esv=ae0e588ff55da115&sca_upv=1&rlz=1C1GCEB_enIN1113IN1113&sxsrf=ADLYWIKv2mSl-mY372y_wfFV9xn9-AXGBA%3A1719346864459&q=FBDownz.Com&stick=H4sIAAAAAAAAAONgU1IxqEhNM0o2TbU0TDJKTrEwsLQyqLCwSLJITTQwTTVKSTMwSzRcxMrt5uSSX55XpeecnwsAGjnaVTYAAAA&mat=CXHrBZjPTSRd&ved=2ahUKEwjw8OeYyveGAxXUoa8BHQoSBUIQrMcEegQIFhAD)**** - **[LinkedIn](https://www.linkedin.com/in/fbdownzcom/)**
 ***
-Other Links : [Privacy](https://fbdownz.com/privacy.html) -  [Term](https://fbdownz.com/terms.html)s -[ About](https://fbdownz.com/about.html) - [Disclaimer](https://fbdownz.com/disclaimer.html) - Contact Us
-***
-Powered By : [GitHub](https://github.com) and [000WebHost](https://000webhost.com)

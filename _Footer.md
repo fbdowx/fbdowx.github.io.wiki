@@ -1,4 +1,4 @@
-Other Links : [Privacy](https://fbdownz.com/privacy.html) -  [Term](https://fbdownz.com/terms.html)s -[ About](https://fbdownz.com/about.html) - [Disclaimer](https://fbdownz.com/disclaimer.html) - Contact Us
+**[Privacy](https://fbdownz.com/privacy.html)** -  **[Term](https://fbdownz.com/terms.html)s** - **[ About](https://fbdownz.com/about.html)** - **[Disclaimer](https://fbdownz.com/disclaimer.html)** - **Contact Us**
 ***
 Powered By : [GitHub](https://github.com) and [000WebHost](https://000webhost.com)
 ***
